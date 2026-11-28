@@ -35,6 +35,7 @@ record EntityPersistentImpl<T extends HookAPI.Persistent>(
 		final var access = EntityHookAccess.instance(entity);
 		return tryLoad(access).orElseGet(() -> {
 			final var instance = supplier.get();
+			access.monumenta$getPersistentEntries().add(Pair.of(key, instance));
 			access.monumenta$getHooks().put(id, instance);
 			return instance;
 		});
