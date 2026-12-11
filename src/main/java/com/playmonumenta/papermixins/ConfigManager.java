@@ -4,8 +4,8 @@ import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import org.slf4j.Logger;
-import org.spongepowered.configurate.yaml.NodeStyle;
-import org.spongepowered.configurate.yaml.YamlConfigurationLoader;
+import org.geysermc.configurate.yaml.NodeStyle;
+import org.geysermc.configurate.yaml.YamlConfigurationLoader;
 
 public class ConfigManager {
 	private static final Logger LOGGER = MonumentaMod.getLogger("Config");

@@ -27,7 +27,6 @@
         "behavior.bugfix.CommodoreMethodVisitorMixin",
         "behavior.bugfix.CraftLootTableMixin",
         "behavior.bugfix.InventoryMixin",
-        "behavior.bugfix.LevelStorageSourceMixin",
         "behavior.bugfix.MobMixin",
         "behavior.bugfix.ServerGamePacketListenerImplMixin",
         "behavior.entity.AbstractArrowMixin",

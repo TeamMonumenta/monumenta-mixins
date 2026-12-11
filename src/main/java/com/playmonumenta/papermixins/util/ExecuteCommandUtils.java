@@ -17,7 +17,8 @@ import net.minecraft.commands.arguments.coordinates.BlockPosArgument;
 import net.minecraft.commands.arguments.coordinates.RotationArgument;
 import net.minecraft.commands.arguments.coordinates.SwizzleArgument;
 import net.minecraft.commands.arguments.coordinates.Vec3Argument;
-import net.minecraft.commands.synchronization.SuggestionProviders;
+import net.minecraft.commands.suggestions.SuggestSummonableEntities;
+import net.minecraft.commands.suggestions.SuggestionContext;
 import net.minecraft.core.SectionPos;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.server.commands.ExecuteCommand;
@@ -175,8 +176,8 @@ public class ExecuteCommandUtils {
 			.then(
 				literal("summon")
 					.then(
-						argument("entity", ResourceArgument.resource(access, Registries.ENTITY_TYPE))
-							.suggests(SuggestionProviders.cast(SuggestionProviders.SUMMONABLE_ENTITIES))
+						argument("entity", ResourceArgument.resource(Registries.ENTITY_TYPE))
+							.suggests(SuggestSummonableEntities.suggestSummonableEntities())
 							.redirect(
 								root,
 								context -> ExecuteCommand.spawnEntityAndRedirect(context.getSource(),

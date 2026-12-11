@@ -46,7 +46,7 @@ public abstract class MinecraftServerMixin {
 		if (this.playerList != null) {
 			LOGGER.info("Saving players");
 			this.playerList.saveAll();
-			this.playerList.removeAll(this.isRestarting);
+			this.playerList.removeAllForShutdown(this.isRestarting);
 
 			try {
 				Thread.sleep(100L);

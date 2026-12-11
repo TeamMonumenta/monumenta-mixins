@@ -13,6 +13,7 @@ import net.kyori.adventure.text.minimessage.ParsingException;
 import net.kyori.adventure.text.minimessage.tag.Tag;
 import net.kyori.adventure.text.minimessage.tag.resolver.ArgumentQueue;
 import net.kyori.adventure.text.minimessage.tag.resolver.TagResolver;
+import net.minecraft.commands.CommandPermissionLevels;
 import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.commands.Commands;
 import net.minecraft.commands.arguments.EntityArgument;
@@ -97,7 +98,7 @@ public class TellMiniCommand {
 
 	public static void register(CommandDispatcher<CommandSourceStack> dispatcher) {
 		dispatcher.register(mcLitPred("tellmini",
-			Commands.hasPermission(Commands.LEVEL_GAMEMASTERS),
+			Commands.hasPermission(CommandPermissionLevels.LEVEL_GAMEMASTERS),
 			lit("msg", generateTellmini(ServerPlayer::sendSystemMessage)),
 			lit("title", generateTellmini(showTitle(ClientboundSetTitleTextPacket::new))),
 			lit("subtitle", generateTellmini(showTitle(ClientboundSetSubtitleTextPacket::new))),

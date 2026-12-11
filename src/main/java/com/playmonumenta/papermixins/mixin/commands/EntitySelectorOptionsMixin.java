@@ -3,9 +3,9 @@ package com.playmonumenta.papermixins.mixin.commands;
 import com.playmonumenta.papermixins.duck.EntitySelectorParserAccess;
 import java.util.Arrays;
 import java.util.function.Predicate;
-import net.minecraft.commands.SharedSuggestionProvider;
 import net.minecraft.commands.arguments.selector.EntitySelectorParser;
 import net.minecraft.commands.arguments.selector.options.EntitySelectorOptions;
+import net.minecraft.commands.suggestions.SuggestionContext;
 import net.minecraft.network.chat.Component;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Shadow;
@@ -41,7 +41,7 @@ public abstract class EntitySelectorOptionsMixin {
 		register("all_worlds", (reader) -> {
 				int i = reader.getReader().getCursor();
 				String string = reader.getReader().readUnquotedString();
-				reader.setSuggestions((builder, _) -> SharedSuggestionProvider.suggest(Arrays.asList("true",
+				reader.setSuggestions((builder, _) -> SuggestionContext.suggest(Arrays.asList("true",
 					"false"), builder));
 				switch (string) {
 				case "true":
