@@ -49,18 +49,18 @@ public abstract class EntitySelectorOptionsMixin {
 			(reader) -> !((EntitySelectorParserAccess) reader).monumenta$getWorldLimitedSet(),
 			Component.literal("Select entities in all worlds")
 		);
-		register("dx",
-			(reader) -> reader.setDeltaX(reader.getX() - reader.getReader().readDouble()),
+		register("x2",
+			(reader) -> reader.setDeltaX(reader.getReader().readDouble() - reader.getX()),
 			(reader) -> reader.getX() != null && reader.getDeltaX() == null,
 			Component.literal("Shorthand that sets dx to x2 - x")
 		);
-		register("dy",
-			(reader) -> reader.setDeltaY(reader.getY() - reader.getReader().readDouble()),
+		register("y2",
+			(reader) -> reader.setDeltaY(reader.getReader().readDouble() - reader.getY()),
 			(reader) -> reader.getY() != null && reader.getDeltaY() == null,
 			Component.literal("Shorthand that sets dy to y2 - y")
 		);
-		register("dz",
-			(reader) -> reader.setDeltaZ(reader.getZ() - reader.getReader().readDouble()),
+		register("z2",
+			(reader) -> reader.setDeltaZ(reader.getReader().readDouble() - reader.getZ()),
 			(reader) -> reader.getZ() != null && reader.getDeltaZ() == null,
 			Component.literal("Shorthand that sets dz to z2 - z")
 		);
