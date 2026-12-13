@@ -47,6 +47,7 @@
         "behavior.entity.AbstractArrowMixin",
         "behavior.entity.AnimalMixin",
         "behavior.entity.BeeMixin",
+        "behavior.entity.CamelMixin",
         "behavior.entity.CreeperMixin",
         "behavior.entity.DolphinMixin",
         "behavior.entity.DrownedMixin",
