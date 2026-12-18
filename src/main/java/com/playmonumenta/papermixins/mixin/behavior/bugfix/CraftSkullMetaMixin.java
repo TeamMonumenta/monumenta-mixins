@@ -70,16 +70,16 @@ public abstract class CraftSkullMetaMixin {
 				// Fill in textures
 				PlayerProfile ownerProfile = new CraftPlayerProfile(this.profile); // getOwnerProfile may return null
 				if (ownerProfile.getTextures().isEmpty()) {
-					// Prepare for future use; note that this makes a clone
-					ownerProfile.update().thenAccept(this::setOwnerProfile);
-					// While update() does its work, try to get textures from cache.
 					// Although the interface says it "does not account for textures",
 					// it does indeed copy the profile properties from cache.
 					ownerProfile.completeFromCache();
 					if (ownerProfile.hasTextures()) {
 						this.setOwnerProfile(ownerProfile);
+						tag.put("SkullOwner", this.serializedProfile);
+					} else {
+						// Prepare for future use; note that this makes a clone
+						ownerProfile.update().thenAccept(this::setOwnerProfile);
 					}
-					tag.put("SkullOwner", this.serializedProfile);
 				}
 			}
 		}
