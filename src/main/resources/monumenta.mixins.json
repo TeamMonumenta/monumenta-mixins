@@ -99,6 +99,7 @@
         "misc.branding.CraftServerMixin",
         "misc.branding.MinecraftServerMixin",
         "misc.debug.ChunkAccessMixin",
+        "misc.debug.SharedConstantsMixin",
         "misc.lifecycle.DedicatedServerMixin",
         "misc.lifecycle.MinecraftServerMixin",
         "optimize.AdvancementTreeMixin",
