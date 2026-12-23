@@ -38,6 +38,7 @@
         "behavior.bugfix.MapItemSavedDataMixin",
         "behavior.bugfix.MobMixin",
         "behavior.bugfix.ServerGamePacketListenerImplMixin",
+        "behavior.bugfix.ServerboundCustomPayloadPacketMixin",
         "behavior.bugfix.upgrade.ConvertTaskMixin",
         "behavior.bugfix.upgrade.ThreadedWorldUpgraderMixin",
         "behavior.bugfix.upgrade.WorldInfoMixin",
