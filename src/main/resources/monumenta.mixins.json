@@ -64,6 +64,7 @@
         "behavior.entity.ProjectileUtilMixin",
         "behavior.entity.ShulkerMixin",
         "behavior.entity.StrayMixin",
+        "behavior.entity.ThrownPotionMixin",
         "behavior.entity.TrackingRangeMixin",
         "behavior.entity.VillagerGoalPackagesMixin",
         "behavior.entity.VillagerMixin",
